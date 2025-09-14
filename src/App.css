@@ -1,38 +1,150 @@
-.App {
-  text-align: center;
+* {
+  box-sizing: border-box;
 }
 
-.App-logo {
-  height: 40vmin;
-  pointer-events: none;
+a {
+  text-decoration: none;
 }
 
-@media (prefers-reduced-motion: no-preference) {
-  .App-logo {
-    animation: App-logo-spin infinite 20s linear;
-  }
+h1,
+h2,
+h3 {
+  margin-top: 0;
+  margin-bottom: 0;
 }
 
-.App-header {
-  background-color: #282c34;
+ul {
+  padding: 0;
+  margin: 0;
+}
+
+p {
+  margin-block-start: 0;
+  margin-block-end: 0;
+}
+
+body {
+  font-family: 'Roboto', Arial, sans-serif;
+  font-style: normal;
+  font-weight: 400;
+  margin: 0;
+  padding: 0;
+
+  color: #000000;
+}
+/*** header ***/
+.header {
+  display: flex;
+
+  max-width: 972px;
+  height: 120px;
+
+  color: #FFFFFF;
+  text-transform: uppercase;
+  line-height: 39px;
+
+  padding: 35px 42px 35px 104px;
+  flex-direction: column;
+  margin: 0 auto;
+}
+
+.header__text {
+  font-size: 34px;
+  font-weight: 900;
+}
+
+.header__text-letter {
+  font-weight: 100;
+}
+
+.header__subtitle {
+  font-size: 10px;
+  line-height: 12px;
+  font-weight: 400;
+  letter-spacing: 5px;
+}
+
+/*** admin panel ***/
+.adminForm {
+  width: 100%;
+
+  background-image: url('./Admin/img/backgroundAdmin.jpg');
+  background-repeat: no-repeat;
+  background-position: center center;
+  background-size: cover;
+
   min-height: 100vh;
+
+  position: relative;
+  z-index: 0;
+}
+
+.login__form{
+  background-color: #EAE9EB;
+  gap: 35px;
+  padding-bottom: 35px;
+
   display: flex;
   flex-direction: column;
   align-items: center;
-  justify-content: center;
-  font-size: calc(10px + 2vmin);
-  color: white;
 }
 
-.App-link {
-  color: #61dafb;
+.login__header-text {
+  color: #FFFFFF;
+  font-size: 22px;
+  line-height: 25px;
+  font-weight: 700;
+
+  text-transform: uppercase;
+  text-align: center;
 }
 
-@keyframes App-logo-spin {
-  from {
-    transform: rotate(0deg);
-  }
-  to {
-    transform: rotate(360deg);
-  }
+.login__header {
+  background-color: #63536C;
+  padding-top: 16px;
+  padding-bottom: 16px;
+  flex-direction: column;
+  width: 100%
+}
+
+.admin-main {
+  max-width: 480px;
+  margin: 0 auto;
+}
+
+.button {
+  color: #FFFFFF;
+  background-color: #16A6AF;
+  
+  font-family: 'Roboto', Arial, sans-serif;
+  text-transform: uppercase;
+  font-size: 14px;
+  font-weight: 500;
+
+  border: none;
+  border-radius: 3px;
+  box-shadow: 0px 0px 3px 0px rgba(0, 0, 0, 0.12), 0px 3px 3px 0px rgba(0, 0, 0, 0.24);
+
+  cursor: pointer;
+}
+
+.login__button {
+  width: 189px;
+  height: 40px;
+}
+
+.form-group {
+  width: 272px;
+  display: flex;
+  flex-direction: column;
+  gap: 1.6px;
+}
+
+.label__text {
+  font-size: 14px;
+  color: #848484;
+}
+
+.login__input {
+  height: 36px;
 }
